@@ -1,0 +1,573 @@
+*{
+    margin-left: 5px;
+}
+
+
+.navigationbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: 600;
+    background-color: white;
+    border-bottom: solid black 1px;
+
+}
+
+.navbar_logo img{
+    width: 200px;
+}
+
+
+.navbar_para button{
+    padding: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    background-color: transparent;
+    border: none;
+}
+.navbar_para button:hover{
+    background-color: rgb(230, 226, 226);
+    border-radius: 75px;
+}
+
+
+.navbar_sign{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar_sign button{
+    background-color: transparent;
+    border: none;
+    padding: 15px;
+}
+.navbar_sign button:hover{
+    background-color: rgb(230, 226, 226);
+    border-radius: 50px;
+}
+
+
+.navbar_sign p{
+    background-color: black;
+    color: white;
+    border-radius: 75px;
+    padding: 10px;
+}
+.navbar_sign p:hover{
+    color: rgb(230, 226, 226);
+}
+
+
+.C-deal{
+    justify-items: center;
+    margin-top: 50px;
+}
+
+.C-deal_button{
+    display: flex;
+    gap: 20px;
+}
+
+.C-deal_Search{
+    width: 700px;
+    background-color: rgb(230, 226, 226);
+    padding: 5px;
+    border-radius: 75px;
+    height: 40px;
+}
+.C-deal_Search input{
+    width: 84%;
+    background-color: transparent;
+    border: none;
+    height: 100%;
+}
+.C-deal_Search input:hover{
+    border: none;
+}
+.C-deal_Search button{
+    background-color:rgb(7, 228, 7);
+    border-radius: 75px;
+    height: 100%;
+    width: 68px;
+    border: none;
+}
+.C-deal_Search button:hover{
+    background-color: rgb(6, 199, 6);
+}
+.C-deal_button{
+    gap: 40px;
+}
+.C-deal p{
+    font-size: 18px;
+    font-weight: 600;
+}
+.C-deal_Heading{
+    font-size: 60px;
+    font-weight: bolder;
+}
+
+
+.sales{
+    height: 500px;
+    margin: 50px;
+    justify-items: center;
+    margin-bottom: 0px;
+}
+.sales img{
+    width: 1100px;
+    height: 500px;
+    position: static;
+    left: 250px;
+    border-radius: 30px;
+}
+.salesdes{
+    position: relative;   
+    bottom: 200px;
+    right: 90px;
+    border-radius: 10px;
+    color: white;
+    font-size: 25px;
+ 
+}
+.sales button{
+    border-radius: 75px;
+    padding: 10px;
+}
+.salesdes p{
+    margin-top: 0px;    
+}
+.salesdes h2{
+    margin-bottom: 0px;
+}
+
+.nxtmeal{
+    margin-top: 50px;
+}
+.cards img{
+    height: 300px;
+    width: 300px;
+}
+.cards{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.cards h2{
+    color: white;
+}
+.card1 h2{
+    position: relative;
+    bottom: 70px;
+    left: 10px;
+}
+.card2 h2{
+    position: relative;
+    bottom: 70px;
+    left: 10px;
+}
+.card3 h2{
+    position: relative;
+    bottom: 70px;
+    left: 10px;
+}
+.card4 h2{
+    position: relative;
+    bottom: 70px;
+    left: 10px;
+}
+
+
+.dis-container{
+    background-color: rgb(208, 207, 207);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    border-radius: 85px;
+    width: 95%;
+    margin-left: 30px;
+}
+.dis-container img{
+    border-radius: 85px;
+}
+.dis-container button{
+    padding: 10px;
+    background-color: transparent;
+    border: none;
+    margin-top: 120px;
+}
+.dis-container button:hover{
+    background-color: gray;
+    border-radius: 80px;
+    color: white;
+}
+
+
+
+
+
+.MustDuo{
+    margin-top: 50px;
+}
+.place img{
+    height: 300px;
+    width: 300px;
+}
+.place{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 10px;
+    margin: none;
+}
+
+.place1{
+    border: black 3px solid;
+    padding: 5px;
+    
+}
+.place2{
+    border: black 3px solid;
+    padding: 5px;
+}
+.place3{
+    border: black 3px solid;
+    padding: 5px;
+}
+.place4{
+    border: black 3px solid;
+    padding: 5px;
+}
+
+.place1{
+  transition: transform .2s;
+}
+.place1:hover {
+  transform: scale(1.1);
+}
+.place2{
+  transition: transform .2s;
+}
+.place2:hover {
+  transform: scale(1.1);
+}
+.place3{
+  transition: transform .2s;
+}
+.place3:hover {
+  transform: scale(1.1);
+}
+.place4{
+  transition: transform .2s;
+}
+.place4:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+
+
+.nxttrip{
+    margin-top: 50px;
+}
+.place img{
+    height: 300px;
+    width: 300px;
+}
+.trips{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 10px;
+    margin: none;
+}
+
+.trip1{
+    border: black 3px solid;
+    padding: 5px;
+    
+}
+.trip2{
+    border: black 3px solid;
+    padding: 5px;
+}
+.trip3{
+    border: black 3px solid;
+    padding: 5px;
+}
+.trip4{
+    border: black 3px solid;
+    padding: 5px;
+}
+
+.trip1{
+  transition: transform .2s;
+}
+.trip1:hover {
+  transform: scale(1.1);
+}
+.trip2{
+  transition: transform .2s;
+}
+.trip2:hover {
+  transform: scale(1.1);
+}
+.trip3{
+  transition: transform .2s;
+}
+.trip3:hover {
+  transform: scale(1.1);
+}
+.trip4{
+  transition: transform .2s;
+}
+.trip4:hover {
+  transform: scale(1.1);
+}
+.trip2 img{
+    width: 350px;
+}
+.trip4 img{
+    width: 350px;
+}
+
+
+.imagefill{
+    padding: 15px;
+    margin-top: 20px;
+    display: flex;
+    background-color: rgb(208, 207, 207);
+    border: 5px solid black;
+    border-radius: 75px;
+}
+.imagefillimg img{
+    border-radius: 75px;
+}
+.imagefilldes{
+    align-content: center;
+    background-color: red;
+    height: fit-content;
+    width: fit-content;
+    padding: 30px;
+    margin-top: 200px;
+    margin-left: 100px;
+    border-radius: 75px;
+}
+.imagefilldes button{
+    background-color: black;
+    color: white;
+    padding: 5px; 
+    
+}
+.imagefilldes button:hover{
+    background-color: white;
+    color: black;
+}
+.imagefilldes{
+  box-shadow: 5px 10px rgb(208, 207, 207);
+}
+.awimage{
+    margin-top: 50px;
+    position: absolute;
+}
+.awdes{
+    position: relative;
+    top: 250px;
+    left: 50px;
+    color: white;
+    font-size: larger;
+}
+.awdes button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.awdes button:hover{
+    background-color: white;
+    color: black;
+}
+
+.footer{
+    background-color: rgb(208, 207, 207);
+    display: flex;
+    margin-top: 500px;
+    padding: 10px;
+    justify-content: space-around;
+}
+.footerhead{
+    display: flex;
+    background-color: rgb(208, 207, 207);
+}
+.footer1{
+    margin-right: 30px;
+}
+.footer2{
+    margin-right: 30px;
+}
+.footer3{
+    margin-right: 30px;
+}
+.footer4{
+    margin-right: 30px;
+}
+.socialmedia{
+    display: flex;
+}
+.footerbutton{
+    display: flex;
+}
+.foot{
+    display: flex;
+    background-color: rgb(208, 207, 207);
+    padding: 10px;
+}
+.socialmedia{
+    padding: 10px;
+}
+.footfoot{
+    align-content: end;
+    margin-left: 400px;
+}
+.footbutton select{
+    padding: 5px;
+    border-radius: 75px;
+}
+.ask button{
+    position: fixed;
+    left: 1300px;
+    top: 610px;
+    z-index: 1;
+    margin: 50px;
+    background-color: green;
+    padding: 15px;
+    border-radius: 75px;
+}
+.imagefilldes{
+    background-color: black;
+    color: white;
+}
+.imagefilldes button{
+    background-color:rgb(208, 207, 207);
+    color: white;
+}
+
+
+.heart1{
+    position: relative;
+    left: 250px;
+    top: 17px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart1:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart2{
+    position: relative;
+    left: 250px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart2:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart3{
+    position: relative;
+    left: 250px;
+    top: 19px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart3:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart4{
+    position: relative;
+    left: 250px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart4:hover{
+    transform: scale(1.1);
+    color: red;
+}
+
+
+
+.heart5{
+    position: relative;
+    left: 170px;
+    top: 10px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart5:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart6{
+    position: relative;
+    left: 300px;
+    top: 15px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart6:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart7{
+    position: relative;
+    left: 250px;
+    top: 19px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart7:hover{
+    transform: scale(1.1);
+    color: red;
+}
+.heart8{
+    position: relative;
+    left: 300px;
+    top: 25px;
+    background-color: rgb(208, 207, 207);
+    width: 30px;
+    padding: 5px;
+    border-radius: 50px;
+}
+.heart8:hover{
+    transform: scale(1.1);
+    color: red;
+}
+
+.navigationbar{
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+@media screen and (max-width : 50%) {
+    .navbar_para{
+        display: none;
+    }
+}
